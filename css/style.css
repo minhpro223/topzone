@@ -1,0 +1,308 @@
+body{
+    font-family: "Segoe UI",sans-serif;
+    margin-top: 0;
+    padding: 0;
+    
+}
+/*header*/
+.top-header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background:#050505;
+    padding: 10px 40px;
+    color: #fff;
+}
+.top-header .logo img{
+    height: 100px;
+}
+.top-header .menu a{
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 40px;
+    font-size: 20px;
+}
+.banner img{
+    width: 100%;
+    height: auto;
+}
+
+.user-tools {
+    display: flex;
+    gap: 10px;
+}
+
+.user-tools button {
+    width: 45px;
+    height: 45px;
+    background-color: #4a4a4a; 
+    border-radius: 50%;   
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none; /* bỏ viền mặc định */
+}
+
+.user-tools button:hover {
+    background-color: #666; /* đổi màu nền khi hover */
+    transform: scale(1.1);
+}
+/*danh sách sản phẩm*/
+.product-card{
+    background-color: #1e1e1e;/*nền khung*/
+    border-radius: 10px;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+    
+    
+    
+}
+.product-card img{
+    
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+    
+}
+.product-list{
+     background-color: #2d2d2d; /* xám đậm giống ảnh */
+
+}
+.product-list .product-list-card {
+    background-color: #2d2d2d; /* xám đậm giống ảnh */
+    color: #fff; /* chữ trắng để dễ nhìn */
+    padding: 20px;
+    display: flex;
+   justify-content: center;
+    gap: 10px;
+}
+.product-list h2{
+    color: #fff;
+    text-align: center;
+    font-size: 40px;
+}
+
+
+.product-card:hover {
+    transform: translateY(-5px); /* nâng card lên khi hover */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+.product-card-iphone .storage span{
+    background-color: #3d3c3c;
+    padding: 5px 8px;
+    margin: 1px;
+    border-radius: 5px;
+    display: inline-block;
+    
+
+}
+/*iphone*/
+.iphone-section {
+    background-color: #2d2d2d; /* nền xám đậm */
+    padding: 20px;
+    color: #fff;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.product-card-iphone .old-price{
+    text-align: center;
+    margin-bottom: 20px;
+    text-decoration: line-through;
+}
+.product-card-iphone .online{
+   color: rgb(247, 164, 10);
+}
+
+
+.iphone-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* tự xuống hàng nếu màn hình nhỏ */
+}
+
+.product-card-iphone {
+    background-color: #1e1e1e;
+    border-radius: 20px;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: #fff;
+}
+
+.product-card-iphone img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.product-card-iphone:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+/* fotter */
+.footer{
+    background-color: #000;
+    color: #fff;
+    font-size: 14px;
+}
+.footer-top{
+    display: flex;
+    justify-content: space-around;
+    background-color: #2d2d2d;
+    padding: 20px 0;
+    text-align: center;
+}
+.footer-item i{
+    font-size: 24px;
+    margin-bottom: 8px;
+    display: block;
+}
+.footer-main{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 30px;
+    gap: 20px;
+    justify-content: space-between;
+}
+.footer-logo img{
+    max-width: 120px;
+}
+.footer-col h4{
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.footer-col p,.footer-col a{
+    margin: 5px 0;
+    color: #ccc;
+    text-decoration: none;
+}
+.social-icons a {
+    margin-right: 10px;
+    color: #fff;
+    font-size: 18px;
+}
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding: 15px;
+    text-align: center;
+    font-size: 12px;
+    color: #999;
+}
+/*banner iphone*/
+.banner-iphone{
+
+    text-align: center;
+    background-color: #2d2d2d;
+    margin-top: -20px;
+}
+.banner-iphone h2{
+    color: #fff;
+    
+
+
+}
+.banner-iphone img{
+    width: 50%;
+    height: auto;
+    border-radius: 20px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    
+    
+}
+/*banner left*/
+.iphone-left a{
+    text-decoration: none;
+    color: #8a8888;
+    padding: 5px;
+    left: -230px;
+    position: relative;
+    top:20px
+}
+.iphone-left a:hover{
+     color: #fff;
+     
+}
+/*banner right*/
+.iphone-right{
+    background-color:#2d2d2d; /* màu nền */
+    padding: 5px;
+    width: 180px;
+    height:30px;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: inline-flex;
+    align-items: center;
+    
+    
+    margin-left: 700px;
+}
+
+.iphone-right option{
+    background: #fdfdfd;
+    font-size: 20px;
+   
+}
+.iphone-right span {
+    font-size: 14px;
+}
+.iphone-right select {
+    
+    background: none;
+    border: none;
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+    border-bottom: 2px solid transparent; /* giữ chỗ gạch */
+    padding: 2px 0;
+    outline: none;
+    cursor: pointer;
+    
+    appearance: none; /* bỏ style mặc định */
+}
+.iphone-right select:hover,
+.iphone-right select:focus {
+    
+    color: #110e0e;
+}
+/*icon hai long va khong hai long*/
+.survey-box {
+        background: #fff;
+        padding: 15px 20px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        max-width: 700px;
+        margin: auto;
+        font-family: Arial, sans-serif;
+        min-height: 80px;
+    }
+    .survey-question {
+        flex: 1;
+        font-size: 14px;
+        color: #000;
+    }
+    .option {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        cursor: pointer;
+        transition: transform 0.2s;
+    }
+    .option:hover {
+        transform: scale(1.1);
+    }
+    .emoji {
+        font-size: 35px;
+    }
