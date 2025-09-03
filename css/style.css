@@ -19,8 +19,12 @@ body{
 .top-header .menu a{
     color: #fff;
     text-decoration: none;
-    padding: 10px 40px;
+    padding: 10px 20px;
     font-size: 20px;
+}
+.menu a.active{
+    background: #333;
+    padding:20px 10px;
 }
 .banner img{
     width: 100%;
